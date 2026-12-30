@@ -1,0 +1,5 @@
+# AgentPlat packages this default favicon directly from source without LFS hydration.
+favicon.png -filter -diff -merge -text
+
+# Keep the portfolio portrait available in standard Git checkouts.
+assets/ebc3651369c8dedb.png -filter -diff -merge -text
